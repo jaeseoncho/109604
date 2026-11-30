@@ -5,13 +5,18 @@
       "name": "네이버 스마트스토어 판매자센터 공지·도움말",
       "url": "https://help.sell.smartstore.naver.com/index.help",
       "content_url": "https://help.sell.smartstore.naver.com/index.help",
-      "hash": "c5820c64484beb0e748bad6cbc677cc87cd75c6d16d291f7152e11ce8433fcbd",
+      "hash": "a5eb2238c79d533e979ebd4db6856da94eb4818cac5d2cbd2b33f20969da7a51",
       "fragments": [
         "2단계 인증",
+        "[변경 안내] 일별 정산내역 '일반정산 금액'에 '반품안심케어 비용'이 포함됩니다.",
         "[정산관리] 수수료의 종류",
         "[정산관리] 정산 시기 (정산내역 조회방법)",
         "[판매자 등급] 판매자 등급의 판매 실적(판매 금액) 산정 기준이 어떻게 되나요?",
         "N+사업자몰",
+        "N배송 FBN 이용약관 별첨3. N배송FBN 운영정책",
+        "N배송 FBN 이용약관 별첨4. N배송FBN 저온상품 특별약관",
+        "N배송 FBN 이용약관 별첨5. N배송FBN 반품 서비스 특별약관",
+        "N배송 FBN 이용약관 별첨6. N배송FBN 이형상품 특별약관",
         "N판매자배송 신청",
         "N판매자배송 운영",
         "★ '상품 등록' 관련 자주 묻는 질문",
@@ -53,7 +58,7 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-product-registration": {
       "name": "스마트스토어 상품등록·수정 도움말",
@@ -213,7 +218,7 @@
         "해외구매대행 상품으로 이전에는 KC인증 없이 상품판매를 했는데, 현재는 KC인증을 받아야 한다고 노출돼요."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-product-kc-exposure": {
       "name": "스마트스토어 상품정보·KC·쇼핑노출 도움말",
@@ -369,7 +374,7 @@
         "해외구매대행 상품의 경우 KC인증정보는 어떻게 기재하나요?"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-seller-info": {
       "name": "스마트스토어 판매자 정보·운영상태 도움말",
@@ -412,7 +417,7 @@
         "휴업(폐업)으로 인해 이용정지가 되었습니다. 어떻게 해제할 수 있나요?"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-telecom-reporting-threshold": {
       "name": "스마트스토어 통신판매업 신고번호 입력 기준",
@@ -451,7 +456,7 @@
         "통신판매업 신고번호 입력기준"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-business-conversion": {
       "name": "스마트스토어 개인→사업자 전환 도움말",
@@ -505,7 +510,7 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-account-manager": {
       "name": "스마트스토어 계정·매니저 권한 도움말",
@@ -542,14 +547,14 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "naver-review-exposure": {
       "name": "스마트스토어 리뷰·스토어 노출 도움말",
       "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=4424",
-      "failure_count": 64,
+      "failure_count": 65,
       "last_error": "fetch failed after 2 attempts: HTTP Error 500: Internal Server Error",
-      "last_failure_at": "2026-11-29T16:26:30+09:00"
+      "last_failure_at": "2026-11-30T17:20:48+09:00"
     },
     "ecommerce-act": {
       "name": "전자상거래 등에서의 소비자보호에 관한 법률",
@@ -566,7 +571,7 @@
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "ecommerce-decree": {
       "name": "전자상거래법 시행령",
@@ -583,7 +588,7 @@
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "ecommerce-rule": {
       "name": "전자상거래법 시행규칙",
@@ -601,7 +606,7 @@
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "product-information-notice": {
       "name": "전자상거래 상품 등의 정보제공 고시",
@@ -615,7 +620,7 @@
         "제정·개정이유"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "gov24-registration": {
       "name": "정부24 통신판매업 신규 신고",
@@ -638,7 +643,7 @@
         "통신판매업신고 | 민원안내 및 신청 | 정부24"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "gov24-change": {
       "name": "정부24 통신판매업 변경 신고",
@@ -657,7 +662,7 @@
         "통신판매업 변경신고서 (전자상거래 등에서의 소비자보호에 관한 법률 시행규칙: 별지 서식 4호)"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "gov24-suspend-close-reopen": {
       "name": "정부24 통신판매업 휴업·폐업·영업재개 신고",
@@ -674,7 +679,7 @@
         "통신판매업 휴업ᆞ폐업ᆞ영업재개 신고서 (전자상거래 등에서의 소비자보호에 관한 법률 시행규칙: 별지 서식 5호)"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "electrical-safety-rule": {
       "name": "전기용품 및 생활용품 안전관리법 시행규칙",
@@ -691,7 +696,7 @@
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "efficiency-regulation": {
       "name": "효율관리기자재 운용규정",
@@ -707,7 +712,7 @@
         "효율관리기자재 운용규정 [시행 2026. 5. 27.] [기후에너지환경부고시 제2026-137호, 2026. 5. 27., 일부개정]"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     },
     "energy-agency-aircon-notices": {
       "name": "한국에너지공단 냉방기·냉난방기 효율 자료실",
@@ -731,8 +736,8 @@
         "효율등급제도"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-11-29T16:26:30+09:00"
+      "last_success_at": "2026-11-30T17:20:48+09:00"
     }
   },
-  "last_checked_at": "2026-11-29T16:26:30+09:00"
+  "last_checked_at": "2026-11-30T17:20:48+09:00"
 }
