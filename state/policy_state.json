@@ -53,7 +53,7 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-product-registration": {
       "name": "스마트스토어 상품등록·수정 도움말",
@@ -213,7 +213,7 @@
         "해외구매대행 상품으로 이전에는 KC인증 없이 상품판매를 했는데, 현재는 KC인증을 받아야 한다고 노출돼요."
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-product-kc-exposure": {
       "name": "스마트스토어 상품정보·KC·쇼핑노출 도움말",
@@ -369,13 +369,13 @@
         "해외구매대행 상품의 경우 KC인증정보는 어떻게 기재하나요?"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-seller-info": {
       "name": "스마트스토어 판매자 정보·운영상태 도움말",
       "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=13257",
       "content_url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=13257",
-      "hash": "adc1098fb391e92396f34fd8839ef93532286aa2d33a0e90e40a48e4e61b8cc8",
+      "hash": "5ae5bfacbe1b9af5329e3fddb5628924872a63fdb9dbedee2ecf66de09ef787d",
       "fragments": [
         "E-mail 주소",
         "N배송 권한 관리",
@@ -386,6 +386,7 @@
         "권한을 보유하고 있는 스토어가 여러 개일 경우 어떻게 관리할 수 있나요?",
         "네이버 커머스 ID 전환 관련 자주 묻는 문의 유형 및 처리 방안",
         "네이버 커머스 ID 전환 시 [단체 아이디는 네이버 아이디로 로그인 지원되지 않습니다.] 얼럿이 노출됩니다.",
+        "네이버 커머스 ID 전환 시 [비즈니스 아이디는 네이버 아이디로 로그인 지원되지 않습니다.] 얼럿이 노출됩니다.",
         "네이버 커머스 ID 전환 이후, 이전 아이디로 로그인이 불가한가요?",
         "네이버 커머스 ID 전환 전 여러 개 스토어 운영중이였으나, 전환 후 일부 스토어만 노출됩니다. 어떻게 해야 하나요?",
         "네이버 커머스 ID 전환 후 로그인이 되지 않아요.",
@@ -412,7 +413,7 @@
         "휴업(폐업)으로 인해 이용정지가 되었습니다. 어떻게 해제할 수 있나요?"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-telecom-reporting-threshold": {
       "name": "스마트스토어 통신판매업 신고번호 입력 기준",
@@ -451,7 +452,7 @@
         "통신판매업 신고번호 입력기준"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-business-conversion": {
       "name": "스마트스토어 개인→사업자 전환 도움말",
@@ -505,7 +506,7 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-account-manager": {
       "name": "스마트스토어 계정·매니저 권한 도움말",
@@ -542,14 +543,14 @@
         "항목별 정산 내역"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     },
     "naver-review-exposure": {
       "name": "스마트스토어 리뷰·스토어 노출 도움말",
       "url": "https://help.sell.smartstore.naver.com/faq/content.help?faqId=4424",
-      "failure_count": 79,
+      "failure_count": 80,
       "last_error": "fetch failed after 2 attempts: HTTP Error 500: Internal Server Error",
-      "last_failure_at": "2026-12-16T04:31:09+09:00"
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "ecommerce-act": {
       "name": "전자상거래 등에서의 소비자보호에 관한 법률",
@@ -565,8 +566,10 @@
         "제정·개정이유",
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "ecommerce-decree": {
       "name": "전자상거래법 시행령",
@@ -582,8 +585,10 @@
         "제정·개정이유",
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "ecommerce-rule": {
       "name": "전자상거래법 시행규칙",
@@ -600,8 +605,10 @@
         "제정·개정이유",
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "product-information-notice": {
       "name": "전자상거래 상품 등의 정보제공 고시",
@@ -614,8 +621,10 @@
         "전자상거래 등에서의 상품 등의 정보제공에 관한 고시 [시행 2023. 1. 1.] [공정거래위원회고시 제2022-15호, 2022. 8. 3., 일부개정]",
         "제정·개정이유"
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "gov24-registration": {
       "name": "정부24 통신판매업 신규 신고",
@@ -637,8 +646,10 @@
         "통신판매업신고",
         "통신판매업신고 | 민원안내 및 신청 | 정부24"
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "gov24-change": {
       "name": "정부24 통신판매업 변경 신고",
@@ -656,8 +667,10 @@
         "통신판매업 변경신고(상호, 주소, 전화번호 등 신고사항 변경시) | 민원안내 및 신청 | 정부24",
         "통신판매업 변경신고서 (전자상거래 등에서의 소비자보호에 관한 법률 시행규칙: 별지 서식 4호)"
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "gov24-suspend-close-reopen": {
       "name": "정부24 통신판매업 휴업·폐업·영업재개 신고",
@@ -673,8 +686,10 @@
         "통신판매업 휴업·폐업·영업재개 신고 | 민원안내 및 신청 | 정부24",
         "통신판매업 휴업ᆞ폐업ᆞ영업재개 신고서 (전자상거래 등에서의 소비자보호에 관한 법률 시행규칙: 별지 서식 5호)"
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "electrical-safety-rule": {
       "name": "전기용품 및 생활용품 안전관리법 시행규칙",
@@ -690,8 +705,10 @@
         "제정·개정이유",
         "현재 시행되고 있는 헌법, 법률, 대통령령, 총리령, 부령과 국회규칙, 대법원규칙, 헌법재판소규칙, 선거관리위원회규칙, 감사원규칙을 찾아볼 수 있습니다."
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "efficiency-regulation": {
       "name": "효율관리기자재 운용규정",
@@ -706,8 +723,10 @@
         "효율관리기자재 운용규정 > 행정규칙 | 국가법령정보센터",
         "효율관리기자재 운용규정 [시행 2026. 5. 27.] [기후에너지환경부고시 제2026-137호, 2026. 5. 27., 일부개정]"
       ],
-      "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "failure_count": 1,
+      "last_success_at": "2026-12-16T04:31:09+09:00",
+      "last_error": "fetch failed after 2 attempts: <urlopen error timed out>",
+      "last_failure_at": "2026-12-16T20:44:14+09:00"
     },
     "energy-agency-aircon-notices": {
       "name": "한국에너지공단 냉방기·냉난방기 효율 자료실",
@@ -731,8 +750,8 @@
         "효율등급제도"
       ],
       "failure_count": 0,
-      "last_success_at": "2026-12-16T04:31:09+09:00"
+      "last_success_at": "2026-12-16T20:44:14+09:00"
     }
   },
-  "last_checked_at": "2026-12-16T04:31:09+09:00"
+  "last_checked_at": "2026-12-16T20:44:14+09:00"
 }
